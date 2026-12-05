@@ -1,0 +1,7 @@
+1
+00:00:00,500 --> 00:00:02,000
+Bem-vindo ao SRT Check.
+
+2
+00:00:02,000 --> 00:00:04,000
+Este arquivo serve para testar o validador.
