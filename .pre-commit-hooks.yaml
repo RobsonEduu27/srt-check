@@ -1,0 +1,7 @@
+- id: srt-check-local
+  name: Check SubRip subtitles
+  entry: srt-check-local
+  language: python
+  files: '(?i)\.srt$'
+  types: [file]
+  exclude: '^examples/zero\.srt$'
