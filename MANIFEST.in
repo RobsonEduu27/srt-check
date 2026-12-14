@@ -1,0 +1,5 @@
+include README.pt-BR.md CHANGELOG.md CONTRIBUTING.md SECURITY.md
+include examples/sample.srt examples/zero.srt
+include tests/__init__.py tests/test_srt_check.py tests/test_gui.py
+include .pre-commit-hooks.yaml
+include tools/build_desktop.py
